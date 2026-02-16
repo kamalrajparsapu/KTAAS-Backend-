@@ -1,0 +1,100 @@
+2023-05-15 08:33:45 [INFO] GET /api/dashboard - Status: 200 OK - Response Time: 78ms - IP: 192.168.1.120
+2023-05-15 08:34:12 [ERROR] POST /api/payments - Status: 400 Bad Request - Exception: InvalidPaymentDetails - IP: 10.0.0.15
+2023-05-15 08:35:30 [WARNING] GET /api/inventory/999 - Status: 404 Not Found - Message: Item not in inventory - IP: 172.16.0.35
+2023-05-15 08:36:18 [INFO] POST /api/notifications - Status: 201 Created - Response Time: 92ms - IP: 192.168.1.125
+2023-05-15 08:37:05 [DEBUG] PATCH /api/profile/7 - Request Payload: {"preferences": {"theme": "dark"}} - IP: 10.0.0.25
+2023-05-15 08:38:22 [ERROR] GET /api/admin/users - Status: 401 Unauthorized - Message: Invalid credentials - IP: 192.168.1.155
+2023-05-15 08:39:40 [INFO] POST /api/register - Status: 200 OK - Response Time: 210ms - IP: 172.16.0.40
+2023-05-15 08:40:15 [WARNING] POST /api/contact - Status: 429 Too Many Requests - Message: 5 attempts exceeded - IP: 10.0.0.30
+2023-05-15 08:41:03 [DEBUG] DELETE /api/sessions/old - Request Headers: {"X-Cleanup-Token": "clean123"} - IP: 192.168.1.115
+2023-05-15 08:42:27 [INFO] GET /api/metrics - Status: 200 OK - Message: 15 active connections - Response Time: 18ms - IP: 127.0.0.1
+2023-05-15 08:43:33 [INFO] GET /api/products?category=electronics - Status: 200 OK - Response Time: 112ms - IP: 192.168.1.130
+2023-05-15 08:44:07 [ERROR] PUT /api/cart/items - Status: 503 Service Unavailable - Exception: RedisTimeout - IP: 10.0.0.35
+2023-05-15 08:45:22 [WARNING] GET /api/user/42/address - Status: 404 Not Found - Message: Address not configured - IP: 172.16.0.45
+2023-05-15 08:46:11 [INFO] POST /api/feedback - Status: 201 Created - Response Time: 65ms - IP: 192.168.1.135
+2023-05-15 08:47:29 [DEBUG] PUT /api/config/limits - Request Payload: {"rate_limit": 100} - IP: 10.0.0.40
+2023-05-15 08:48:44 [ERROR] GET /api/export/csv - Status: 403 Forbidden - Message: Insufficient privileges - IP: 192.168.1.160
+2023-05-15 08:49:52 [INFO] POST /api/auth/refresh - Status: 200 OK - Response Time: 85ms - IP: 172.16.0.50
+2023-05-15 08:50:18 [WARNING] DELETE /api/logs/old - Status: 400 Bad Request - Message: Invalid date range - IP: 10.0.0.45
+2023-05-15 08:51:37 [DEBUG] PATCH /api/orders/78 - Request Headers: {"If-Match": "a1b2c3d4"} - IP: 192.168.1.120
+2023-05-15 08:52:05 [INFO] GET /api/system/status - Status: 200 OK - Message: All systems operational - Response Time: 12ms - IP: localhost
+2023-05-15 08:53:21 [INFO] GET /api/news?limit=10 - Status: 200 OK - Response Time: 54ms - IP: 192.168.1.140
+2023-05-15 08:54:39 [ERROR] POST /api/upload - Status: 413 Payload Too Large - Exception: FileSizeExceeded - IP: 10.0.0.50
+2023-05-15 08:55:47 [WARNING] GET /api/reports/weekly - Status: 304 Not Modified - Message: Cached response served - IP: 172.16.0.55
+2023-05-15 08:56:13 [INFO] PUT /api/user/preferences - Status: 200 OK - Response Time: 73ms - IP: 192.168.1.145
+2023-05-15 08:57:28 [DEBUG] POST /api/webhooks - Request Payload: {"event": "payment.received"} - IP: 10.0.0.55
+2023-05-15 08:58:42 [ERROR] GET /api/legacy/data - Status: 410 Gone - Message: Endpoint deprecated - IP: 192.168.1.165
+2023-05-15 08:59:59 [INFO] POST /api/subscriptions - Status: 200 OK - Response Time: 185ms - IP: 172.16.0.60
+2023-05-15 09:00:24 [WARNING] GET /api/search?q=test - Status: 429 Too Many Requests - Message: Search quota exceeded - IP: 10.0.0.60
+2023-05-15 09:01:33 [DEBUG] DELETE /api/temp/files - Request Headers: {"X-Request-ID": "req123456"} - IP: 192.168.1.125
+2023-05-15 09:02:47 [INFO] GET /api/version - Status: 200 OK - Message: v2.5.1 - Response Time: 8ms - IP: 127.0.0.1
+2023-05-15 09:03:15 [INFO] GET /api/catalog - Status: 200 OK - Response Time: 95ms - IP: 192.168.1.150
+2023-05-15 09:04:29 [ERROR] PATCH /api/orders/123/status - Status: 409 Conflict - Exception: OrderAlreadyProcessed - IP: 10.0.0.65
+2023-05-15 09:05:44 [WARNING] POST /api/analytics - Status: 404 Not Found - Message: Project not found - IP: 172.16.0.65
+2023-05-15 09:06:52 [INFO] DELETE /api/cache - Status: 202 Accepted - Response Time: 210ms - IP: 192.168.1.155
+2023-05-15 09:07:18 [DEBUG] PUT /api/integrations/slack - Request Payload: {"webhook": "https://hooks.slack.com/..."} - IP: 10.0.0.70
+2023-05-15 09:08:33 [ERROR] GET /api/admin/audit - Status: 403 Forbidden - Message: Admin access required - IP: 192.168.1.170
+2023-05-15 09:09:47 [INFO] POST /api/auth/logout - Status: 200 OK - Response Time: 42ms - IP: 172.16.0.70
+2023-05-15 09:10:12 [WARNING] GET /api/backup - Status: 302 Found - Message: Redirecting to CDN - IP: 10.0.0.75
+2023-05-15 09:11:25 [DEBUG] POST /api/queue - Request Headers: {"X-Priority": "high"} - IP: 192.168.1.130
+2023-05-15 09:12:39 [INFO] GET /api/status - Status: 200 OK - Message: Service normal - Response Time: 15ms - IP: localhost
+2023-05-15 09:13:54 [INFO] GET /api/users/8/profile - Status: 200 OK - Response Time: 68ms - IP: 192.168.1.160
+2023-05-15 09:14:22 [ERROR] POST /api/validate - Status: 422 Unprocessable Entity - Exception: InvalidInputFormat - IP: 10.0.0.80
+2023-05-15 09:15:37 [WARNING] PUT /api/content/55 - Status: 412 Precondition Failed - Message: ETag mismatch - IP: 172.16.0.75
+2023-05-15 09:16:45 [INFO] GET /api/statistics - Status: 200 OK - Response Time: 125ms - IP: 192.168.1.165
+2023-05-15 09:17:59 [DEBUG] PATCH /api/settings/notifications - Request Payload: {"email": false, "sms": true} - IP: 10.0.0.85
+2023-05-15 09:18:27 [ERROR] DELETE /api/data/old - Status: 500 Internal Server Error - Exception: StorageBackendError - IP: 192.168.1.175
+2023-05-15 09:19:42 [INFO] POST /api/webhooks/stripe - Status: 200 OK - Response Time: 88ms - IP: 172.16.0.80
+2023-05-15 09:20:15 [WARNING] GET /api/experimental/feature - Status: 501 Not Implemented - Message: Feature disabled - IP: 10.0.0.90
+2023-05-15 09:21:33 [DEBUG] PUT /api/user/12/password - Request Headers: {"X-Requested-With": "XMLHttpRequest"} - IP: 192.168.1.140
+2023-05-15 09:22:47 [INFO] GET /api/ping - Status: 200 OK - Message: pong - Response Time: 3ms - IP: 127.0.0.1
+2023-05-15 09:23:12 [INFO] GET /api/transactions?page=2 - Status: 200 OK - Response Time: 142ms - IP: 192.168.1.170
+2023-05-15 09:24:28 [ERROR] POST /api/convert - Status: 400 Bad Request - Exception: UnsupportedFormat - IP: 10.0.0.95
+2023-05-15 09:25:44 [WARNING] GET /api/legacy/users - Status: 301 Moved Permanently - Message: Use /v2/users instead - IP: 172.16.0.85
+2023-05-15 09:26:52 [INFO] PUT /api/queue/priority - Status: 200 OK - Response Time: 67ms - IP: 192.168.1.175
+2023-05-15 09:27:18 [DEBUG] POST /api/audit - Request Payload: {"action": "login", "user": "admin"} - IP: 10.0.0.100
+2023-05-15 09:28:33 [ERROR] GET /api/sensitive/data - Status: 403 Forbidden - Message: Compliance restriction - IP: 192.168.1.180
+2023-05-15 09:29:47 [INFO] POST /api/auth/token - Status: 200 OK - Response Time: 105ms - IP: 172.16.0.90
+2023-05-15 09:30:12 [WARNING] DELETE /api/temp - Status: 400 Bad Request - Message: Directory not empty - IP: 10.0.0.105
+2023-05-15 09:31:25 [DEBUG] GET /api/debug - Request Headers: {"X-Debug-Token": "debug123"} - IP: 192.168.1.150
+2023-05-15 09:32:39 [INFO] GET /api/healthcheck - Status: 200 OK - Message: OK - Response Time: 7ms - IP: localhost
+2023-05-15 09:33:54 [INFO] GET /api/customers?active=true - Status: 200 OK - Response Time: 178ms - IP: 192.168.1.180
+2023-05-15 09:34:22 [ERROR] PUT /api/invoice/78 - Status: 423 Locked - Exception: InvoiceBeingProcessed - IP: 10.0.0.110
+2023-05-15 09:35:37 [WARNING] POST /api/messages - Status: 404 Not Found - Message: Invalid endpoint - IP: 172.16.0.95
+2023-05-15 09:36:45 [INFO] DELETE /api/sessions/expired - Status: 204 No Content - Response Time: 52ms - IP: 192.168.1.185
+2023-05-15 09:37:59 [DEBUG] PATCH /api/config/rate-limits - Request Payload: {"api": 1000, "auth": 100} - IP: 10.0.0.115
+2023-05-15 09:38:27 [ERROR] GET /api/admin/logs - Status: 401 Unauthorized - Message: Token expired - IP: 192.168.1.190
+2023-05-15 09:39:42 [INFO] POST /api/webhooks/github - Status: 202 Accepted - Response Time: 92ms - IP: 172.16.0.100
+2023-05-15 09:40:15 [WARNING] GET /api/export/pdf - Status: 429 Too Many Requests - Message: Daily export limit reached - IP: 10.0.0.120
+2023-05-15 09:41:33 [DEBUG] PUT /api/user/5/avatar - Request Headers: {"Content-Length": "24576"} - IP: 192.168.1.160
+2023-05-15 09:42:47 [INFO] GET /api/service/status - Status: 200 OK - Message: Operational - Response Time: 9ms - IP: 127.0.0.1
+2023-05-15 09:43:12 [INFO] GET /api/products/search?q=phone - Status: 200 OK - Response Time: 156ms - IP: 192.168.1.190
+2023-05-15 09:44:28 [ERROR] POST /api/process - Status: 502 Bad Gateway - Exception: UpstreamTimeout - IP: 10.0.0.125
+2023-05-15 09:45:44 [WARNING] PUT /api/document/version - Status: 409 Conflict - Message: Version conflict - IP: 172.16.0.105
+2023-05-15 09:46:52 [INFO] GET /api/features - Status: 200 OK - Response Time: 88ms - IP: 192.168.1.195
+2023-05-15 09:47:18 [DEBUG] POST /api/automation - Request Payload: {"trigger": "nightly", "action": "backup"} - IP: 10.0.0.130
+2023-05-15 09:48:33 [ERROR] DELETE /api/resource/55 - Status: 403 Forbidden - Message: Resource in use - IP: 192.168.1.200
+2023-05-15 09:49:47 [INFO] POST /api/auth/2fa - Status: 200 OK - Response Time: 210ms - IP: 172.16.0.110
+2023-05-15 09:50:12 [WARNING] GET /api/archive/2023 - Status: 400 Bad Request - Message: Invalid year format - IP: 10.0.0.135
+2023-05-15 09:51:25 [DEBUG] PATCH /api/system/config - Request Headers: {"X-Config-Version": "1.2.3"} - IP: 192.168.1.170
+2023-05-15 09:52:39 [INFO] GET /api/uptime - Status: 200 OK - Message: 99.98% - Response Time: 11ms - IP: localhost
+2023-05-15 09:53:54 [INFO] GET /api/orders?status=completed - Status: 200 OK - Response Time: 134ms - IP: 192.168.1.200
+2023-05-15 09:54:22 [ERROR] PUT /api/user/99/role - Status: 404 Not Found - Exception: UserNotFound - IP: 10.0.0.140
+2023-05-15 09:55:37 [WARNING] POST /api/import - Status: 413 Payload Too Large - Message: Max 10MB allowed - IP: 172.16.0.115
+2023-05-15 09:56:45 [INFO] DELETE /api/tokens/expired - Status: 204 No Content - Response Time: 45ms - IP: 192.168.1.205
+2023-05-15 09:57:59 [DEBUG] GET /api/debug/info - Request Payload: {"level": "verbose"} - IP: 10.0.0.145
+2023-05-15 09:58:27 [ERROR] POST /api/batch - Status: 500 Internal Server Error - Exception: WorkerPoolExhausted - IP: 192.168.1.210
+2023-05-15 09:59:42 [INFO] GET /api/webhooks/list - Status: 200 OK - Response Time: 78ms - IP: 172.16.0.120
+2023-05-15 10:00:15 [WARNING] PUT /api/configuration - Status: 405 Method Not Allowed - Message: Use PATCH instead - IP: 10.0.0.150
+2023-05-15 10:01:33 [DEBUG] POST /api/events - Request Headers: {"X-Event-Source": "mobile-app"} - IP: 192.168.1.180
+2023-05-15 10:02:47 [INFO] GET /api/readiness - Status: 200 OK - Message: Ready - Response Time: 6ms - IP: 127.0.0.1
+2023-05-15 10:03:12 [INFO] GET /api/inventory - Status: 200 OK - Response Time: 87ms - IP: 192.168.1.210
+2023-05-15 10:04:28 [ERROR] POST /api/checkout - Status: 402 Payment Required - Exception: PaymentFailed - IP: 10.0.0.155
+2023-05-15 10:05:44 [WARNING] GET /api/user/0 - Status: 400 Bad Request - Message: Invalid user ID - IP: 172.16.0.125
+2023-05-15 10:06:52 [INFO] PUT /api/settings/timezone - Status: 200 OK - Response Time: 62ms - IP: 192.168.1.215
+2023-05-15 10:07:18 [DEBUG] DELETE /api/cache/keys - Request Payload: {"keys": ["user:123:profile"]} - IP: 10.0.0.160
+2023-05-15 10:08:33 [ERROR] GET /api/admin/metrics - Status: 403 Forbidden - Message: Requires admin role - IP: 192.168.1.220
+2023-05-15 10:09:47 [INFO] POST /api/auth/reset-password - Status: 200 OK - Response Time: 145ms - IP: 172.16.0.130
+2023-05-15 10:10:12 [WARNING] PATCH /api/orders/101 - Status: 409 Conflict - Message: Order already shipped - IP: 10.0.0.165
+2023-05-15 10:11:25 [DEBUG] GET /api/debug/sql - Request Headers: {"X-Debug-Mode": "true"} - IP: 192.168.1.190
+2023-05-15 10:12:39 [INFO] GET /api/liveness - Status: 200 OK - Message: Alive - Response Time: 4ms - IP: localhost

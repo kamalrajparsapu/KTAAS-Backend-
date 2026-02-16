@@ -1,0 +1,111 @@
+########################################
+# Environment / IDE
+########################################
+.venv/
+.vscode/
+.env
+.env.example
+
+########################################
+# Python cache
+########################################
+__pycache__/
+**/__pycache__/
+
+########################################
+# Data dumps / large folders (from your listing)
+########################################
+Appendix\ 8\ \(Ticket\ Dump\)\ \(1\)/
+audio-chunks/
+AUS/
+USA/
+EU/
+Master/
+
+cache/
+Final_faiss_index_store_ticket_data/
+path_to_model_directory/
+
+
+
+decoded_files/
+decoded_files-final/
+decoded_files-final-AUS/
+decoded_files-final-usa/
+decoded_files_AUS/
+decoded_files_EU/
+decoded_files_Master/
+decoded_files_sentimen/
+decoded_files_sla_api/
+decoded_files_ticket_api/
+decoded_files_USA/
+
+output/
+output_sla_report/
+output_Ticket_distributions/
+
+
+
+Sentiment_Analysis/
+
+
+
+RFP\ App\ List_Analysis\ by\ Account\ Team\ v01\ \(1\)\ _\ Aflac/
+RFP\ App\ List_Analysis\ by\ Account\ Team\ v01\ \(1\)\ _\ Aflac-1/
+RFP\ App\ List_Analysis\ by\ Account\ Team\ v01\ \(1\)\ _\ Aflac-2/
+
+Venerable\ -\ incident\ analysis\ -\ Only\ Transition1/
+
+########################################
+# Logs / temp outputs (from your listing)
+########################################
+*.log
+app_logs.txt
+decoded_output.log
+encoded_base64.log
+pandasai.log
+
+########################################
+# Jupyter temporary artifacts
+########################################
+.ipynb_checkpoints/
+
+########################################
+# Archives / installers / wheels
+########################################
+*.zip
+*.whl
+
+########################################
+# Large binary documents (present in your listing)
+########################################
+*.pdf
+*.docx
+*.pptx
+*.odt
+*.xlsx
+*.md
+*.csv
+*.ts
+
+########################################
+# Media files (present in your listing)
+########################################
+*.mp4
+*.mp3
+*.wav
+
+########################################
+# Images (present in your listing)
+########################################
+*.png
+
+########################################
+# Generated / exported files often not needed in git (present in your listing)
+########################################
+*.html
+processed_files.json
+
+
+final-12-video.ipynb
+newer.ipynb
